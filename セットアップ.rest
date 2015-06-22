@@ -1,0 +1,30 @@
+Javaのみでの起動
+=================
+
+
+Datomic
+-------
+
+Control Busで使うDatomicをインストールします。
+JobStreamerでは最大2コネクションしか使わないため、Free editionでの運用が可能です。
+
+1. Datomicをダウンロードします。最新版で構いません。
+
+    % wget https://my.datomic.com/downloads/free
+
+2. 展開します。
+
+    % unzip datomic-free-0.9.5186.zip
+    % cd datomic-free-0.9.5186
+
+3. 移動し、起動します。
+
+    % bin/transactor config/samples/free-transactor-template.properties
+
+Control Bus
+------------
+
+コントロールバスを起動します。
+
+
+管理コンソール
