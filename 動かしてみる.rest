@@ -1,0 +1,32 @@
+Get started
+=============
+
+管理コンソールへのアクセス
+---------------------------
+
+デフォルトポートで全てのプロセスを立ち上げているとします。
+
+ブラウザで http://[JobStreamerのconsoleのホスト]:8080 にアクセスします。
+これが管理コンソールです。
+
+
+Exampleのデプロイ
+------------------
+
+ジョブを作りますが、JavaBatchのアプリケーションが必要です。
+ちょっと動かしてみる用に、[[Exampleアプリケーション|https://github.com/job-streamer/job-streamer-examples]]があります。
+
+    % git clone https://github.com/job-streamer/job-streamer-examples.git
+
+します。このExampleはコントロールバスと同一のサーバに配置するようにしてください。
+
+    % cd job-streamer-examples
+    % mvn -e job-streamer:deploy
+
+これで、コントロールバスにExampleアプリケーションがデプロイされます。
+
+Jobの作成
+--------------------
+
+ジョブを作ってみます。
+
